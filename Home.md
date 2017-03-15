@@ -1,3 +1,3 @@
 Dynamically generated Multiplication Table based on user input
 
-Screenshot : 
+Screenshot : https://github.com/uditrpanchal/PHP-Dynamic-Multiplication-Table/blob/master/MultiplicationTable.PNG
